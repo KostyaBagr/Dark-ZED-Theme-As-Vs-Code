@@ -1,0 +1,89 @@
+{
+  "bottom_dock_layout": "contained",
+  "vim_mode": true,
+  "terminal": {
+    "blinking": "on"
+  },
+  "preview_tabs": {
+    "enabled": false
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "tabs": {
+    "file_icons": false
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "cursor_shape": "bar",
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000
+    }
+  },
+  "file_types": {
+    "html": ["*.tmpl"]
+  },
+  "wrap_guides": [99, 120],
+  "project_panel": {
+    "dock": "left"
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 13.0,
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Ayu Mirage"
+  },
+  "theme_overrides": {
+    "Ayu Mirage": {
+      "text": "#e4eef8",
+      "text.muted": "#c5d4e6",
+      "created": "#9eb4cc",
+      "editor.foreground": "#b5c7da",
+      "editor.background": "#171f30",
+      "editor.gutter.background": "#171f30",
+      "editor.active_line.background": "#212b40",
+      "editor.line_number": "#5d6e86",
+      "editor.active_line_number": "#c5d4e6",
+      "tab.active_background": "#171f30",
+      "toolbar.background": "#171f30",
+      "syntax": {
+        "primary": { "color": "#b5c7da" },
+        "variable": { "color": "#b5c7da" },
+        "variable.parameter": { "color": "#9eb4cc" },
+        "namespace": { "color": "#b5c7da" },
+        "embedded": { "color": "#b5c7da" },
+        "keyword": { "color": "#7ea0c4" },
+        "function": { "color": "#8eb0cc" },
+        "type": { "color": "#6a9cc4" },
+        "constant": { "color": "#8aa6c2" },
+        "boolean": { "color": "#8eb4d4" },
+        "number": { "color": "#8eb4d4" },
+        "operator": { "color": "#8aa3be" },
+        "enum": { "color": "#7ea0c4" },
+        "preproc": { "color": "#7ea0c4" },
+        "property": { "color": "#7eb6d6" },
+        "attribute": { "color": "#7eb6d6" },
+        "tag": { "color": "#7eb6d6" },
+        "punctuation": { "color": "#8b9eb2" },
+        "punctuation.bracket": { "color": "#8b9eb2" },
+        "punctuation.delimiter": { "color": "#8b9eb2" },
+        "string": { "color": "#a8d0b8" },
+        "comment": { "color": "#6a7e96" },
+        "comment.doc": { "color": "#7d90a6" }
+      }
+    }
+  },
+  "languages": {
+    "Python": {
+      "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports.ruff": true,
+        "source.fixAll.ruff": true
+      }
+    }
+  }
+}
